@@ -25,6 +25,7 @@ A curated list of powerful AI tools for developers, creators, designers, entrepr
 - Runway
 - Pika
 - Kling AI
+- [LobbyClip](https://www.lobbyclip.com/) - Creates short Hotel Lobby-style AI duo videos from two photos.
 
 ## 🎙️ Voice AI
 - ElevenLabs
